@@ -1,0 +1,2 @@
+# Test report
+Node syntax checks passed for app.js and content.js. Static asset and ZIP integrity checks performed. Browser interaction, actual audio playback, screen reader, mobile and smartboard testing have not been performed. WCAG conformance is not certified. Before launch test every route, both languages, quiz retry and scoring, local progress, certificate printing, browser voice availability, keyboard access, and mobile layout. This is a working core prototype, not full implementation of every master prompt requirement.
